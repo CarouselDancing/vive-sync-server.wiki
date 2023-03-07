@@ -3,7 +3,7 @@ This repository contains a prototype for dancing in VR with agents and remote us
 
 
 The repository is organized using submodules and a separate repository for the client server:
-![dependencies](https://user-images.githubusercontent.com/14311090/223436342-f6c7cbc3-6042-42b2-a187-5f94aa9e057e.png)
+![dependencies](https://user-images.githubusercontent.com/14311090/223436632-5b5f40c9-e66f-4cdb-9e9e-7e365ec6b8a1.png)
 
 
 

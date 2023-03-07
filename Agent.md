@@ -1,1 +1,2 @@
-The following sequence diagram shows the initialization of the agent.
+The following figure shows the a sequence diagram of the initialization of the agents. 
+![server_side_agent](https://user-images.githubusercontent.com/14311090/223424898-b55dfbc3-1a99-44c7-b53b-ad1005900f09.png)

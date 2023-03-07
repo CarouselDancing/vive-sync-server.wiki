@@ -1,4 +1,8 @@
 The agents use Motion Matching approach based on a [reference implementation by Daniel Holden](https://github.com/orangeduck/Motion-Matching.git) combined with a Ragdoll for physics interaction on the upper body.
+![mm_overview](https://user-images.githubusercontent.com/14311090/223433810-440e5fdc-1d7b-46c0-a50d-08c99c7baa70.png)
+
+
+The following figure shows the server side agent loop.
 ![server_side_loop](https://user-images.githubusercontent.com/14311090/223432467-c49167e3-036f-43ed-8cb4-24fc19bc8cbd.png)
 
 The following figure shows a sequence diagram of the initialization of one agent. 

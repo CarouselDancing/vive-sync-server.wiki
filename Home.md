@@ -2,8 +2,9 @@
 This repository contains a prototype for dancing in VR with agents and remote users. The prototype uses the [Mirror library](https://github.com/MirrorNetworking/Mirror) for the synchronization of the poses. In the course of the project the network library will be extended or replaced with a custom protocol. Both users and agents use avatars by [ReadyPlayerMe](https://readyplayer.me/de). The agents are simulated on the server side. The client provides the option to use Vive Trackers in combination with an IK Rig to track the poses of the user. In the course of the project it is planned to use markerless tracking.
 
 
-There are separate repositories for the client server with common dependencies as submodules:
+There are separate repositories for the client and server with common dependencies as submodules:
 ![dependencies](https://user-images.githubusercontent.com/14311090/223436632-5b5f40c9-e66f-4cdb-9e9e-7e365ec6b8a1.png)
+Only the client project uses OpenXR as dependency for VR.
 
 The repositories contain download scripts for the motion data and the worlds. Worlds are loaded using asset bundles located in the StreamingAssets folder. Currently only one world is available: 
 https://github.com/CarouselDancing/plantworld

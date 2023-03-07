@@ -4,7 +4,7 @@ This repository contains a prototype for dancing in VR with agents and remote us
 
 There are separate repositories for the client and server with common dependencies as submodules:
 ![dependencies](https://user-images.githubusercontent.com/14311090/223436632-5b5f40c9-e66f-4cdb-9e9e-7e365ec6b8a1.png)
-Only the client project uses OpenXR as dependency for VR. The server build can also be used to join as observer client to a session without spawning a user avatar.
+The NetworkAvatar submodule contains the NetworkBehavior implementation for avatars and agents. The FigureGenerator submodule contains functions for the generation of Ragdolls. The BaselineAgent submodule wraps the MotionMatching controller with basic control logic. Only the client project uses OpenXR as dependency for VR. The server build can also be used to join as observer client to a session without spawning a user avatar.
 
 The repositories contain download scripts for the motion data and the worlds. Worlds are loaded using asset bundles located in the StreamingAssets folder. Currently only one world is available: 
 https://github.com/CarouselDancing/plantworld

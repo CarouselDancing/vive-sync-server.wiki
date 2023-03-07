@@ -5,8 +5,9 @@ This repository contains a prototype for dancing in VR with agents and remote us
 There are separate repositories for the client server with common dependencies as submodules:
 ![dependencies](https://user-images.githubusercontent.com/14311090/223436632-5b5f40c9-e66f-4cdb-9e9e-7e365ec6b8a1.png)
 
-Worlds are loaded using asset bundles. Currently only one world is available: 
+The repositories contain download scripts for the motion data and the worlds. Worlds are loaded using asset bundles located in the StreamingAssets folder. Currently only one world is available: 
 https://github.com/CarouselDancing/plantworld
+The asset bundles were chosen so worlds could be downloaded dynamically from a REST service. This was, however, not yet implemented instead the Resources directory contains an assetDatabase.json file that lists the world files.
 
 The architecture enables multiple users to connect to the same server and interact with multiple agents. 
 ![communication](https://user-images.githubusercontent.com/14311090/223430056-cec5b2eb-3a85-4bdd-965c-921ad000095a.png)

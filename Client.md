@@ -3,4 +3,4 @@ The following sequence diagram shows the initialization of a client avatar as ow
 
 
 The following sequence diagram shows the initialization of a user avatar from the perspective of other users.
-![client_side_avatar_setup (owner)](https://user-images.githubusercontent.com/14311090/223429305-e3f4bc61-5374-4bba-9a97-dc631dec50eb.png)
+![client_side_avatar_setup (not owner)](https://user-images.githubusercontent.com/14311090/223430650-2358d420-b75f-4f44-ad68-a9f73bbfb883.png)

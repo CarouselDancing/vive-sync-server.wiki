@@ -1,0 +1,1 @@
+The following sequence diagram shows the initialization of the agent.

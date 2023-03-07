@@ -5,7 +5,7 @@ The agents use Motion Matching approach based on a [reference implementation by 
 A demo of the motion matching can be found here: https://github.com/CarouselDancing/motion-matching-demo
 
 
-The following figure shows the integration of motion matching in the server side agent loop.
+The following figure shows the integration of motion matching in the server side agent loop as data-driven animation controller.
 ![server_side_loop](https://user-images.githubusercontent.com/14311090/223432467-c49167e3-036f-43ed-8cb4-24fc19bc8cbd.png)
 
 

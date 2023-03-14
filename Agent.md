@@ -1,6 +1,6 @@
 The agents use Motion Matching approach based on a [reference implementation by Daniel Holden](https://github.com/orangeduck/Motion-Matching.git) combined with a Ragdoll for physics interaction on the upper body. 
 
-![mm_overview](https://user-images.githubusercontent.com/14311090/223433810-440e5fdc-1d7b-46c0-a50d-08c99c7baa70.png)
+![mm_overview_v2](https://user-images.githubusercontent.com/14311090/225106899-95ef6a03-6f87-48c8-ac72-592ab6ff2555.png)
 
 A demo of the motion matching can be found here: https://github.com/CarouselDancing/motion-matching-demo
 
